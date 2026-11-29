@@ -60,7 +60,7 @@
         return '<a href="' + n[1] + '"' + (n[0] === page ? ' class="on" aria-current="page"' : "") + ">" + esc(n[2]) + "</a>";
       }).join("") + "</nav></header>";
     document.getElementById("foot").textContent =
-      "A new report every morning at about 09:20 London time. The weekly summary comes out on Saturday.";
+      "The weekly summary comes out on Saturday.";
   }
   function setDateline(t) { var el = document.getElementById("dateline"); if (el) el.textContent = t; }
   function fail(err) {

@@ -4,7 +4,7 @@
 
 Read it at **https://bigdaddy284.github.io/daily-reports/**
 
-Every morning a scheduled task checks the star and fork counts of about 5,000 popular and fast-moving repositories, compares them with the day before, and publishes the results as a report and on the website.
+Every day, shortly after midnight UK time, a scheduled task checks the star and fork counts of about 5,000 popular and fast-moving repositories, compares them with the day before, and publishes the results as a report and on the website.
 
 ## What's in the report
 
