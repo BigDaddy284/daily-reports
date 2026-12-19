@@ -1,6 +1,11 @@
 {
  "reports": [
   {
+   "date": "2026-12-19",
+   "mode": "weekly",
+   "file": "2026-12-19-weekly.json"
+  },
+  {
    "date": "2026-12-18",
    "mode": "daily",
    "file": "2026-12-18-daily.json"
